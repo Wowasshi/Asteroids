@@ -1,16 +1,8 @@
-{"timestamp": "21:25:25.539", "elapsed_s": 2, "frame": 60, "screen_size": []}
-{"timestamp": "21:25:25.562", "elapsed_s": 2, "frame": 120, "screen_size": []}
-{"timestamp": "21:25:25.584", "elapsed_s": 2, "frame": 180, "screen_size": []}
-{"timestamp": "21:25:25.606", "elapsed_s": 2, "frame": 240, "screen_size": []}
-{"timestamp": "21:25:25.629", "elapsed_s": 2, "frame": 300, "screen_size": []}
-{"timestamp": "21:25:25.652", "elapsed_s": 2, "frame": 360, "screen_size": []}
-{"timestamp": "21:25:25.675", "elapsed_s": 2, "frame": 420, "screen_size": []}
-{"timestamp": "21:25:25.698", "elapsed_s": 2, "frame": 480, "screen_size": []}
-{"timestamp": "21:25:25.721", "elapsed_s": 2, "frame": 540, "screen_size": []}
-{"timestamp": "21:25:25.744", "elapsed_s": 2, "frame": 600, "screen_size": []}
-{"timestamp": "21:25:25.768", "elapsed_s": 2, "frame": 660, "screen_size": []}
-{"timestamp": "21:25:25.794", "elapsed_s": 2, "frame": 720, "screen_size": []}
-{"timestamp": "21:25:25.818", "elapsed_s": 2, "frame": 780, "screen_size": []}
-{"timestamp": "21:25:25.843", "elapsed_s": 2, "frame": 840, "screen_size": []}
-{"timestamp": "21:25:25.869", "elapsed_s": 2, "frame": 900, "screen_size": []}
-{"timestamp": "21:25:25.896", "elapsed_s": 2, "frame": 960, "screen_size": []}
+{"timestamp": "21:36:11.544", "elapsed_s": 0, "frame": 60, "screen_size": [1280, 720]}
+{"timestamp": "21:36:12.509", "elapsed_s": 1, "frame": 120, "screen_size": [1280, 720]}
+{"timestamp": "21:36:13.474", "elapsed_s": 2, "frame": 180, "screen_size": [1280, 720]}
+{"timestamp": "21:36:14.438", "elapsed_s": 3, "frame": 240, "screen_size": [1280, 720]}
+{"timestamp": "21:36:15.405", "elapsed_s": 4, "frame": 300, "screen_size": [1280, 720]}
+{"timestamp": "21:36:16.369", "elapsed_s": 5, "frame": 360, "screen_size": [1280, 720]}
+{"timestamp": "21:36:17.336", "elapsed_s": 6, "frame": 420, "screen_size": [1280, 720]}
+{"timestamp": "21:36:18.301", "elapsed_s": 7, "frame": 480, "screen_size": [1280, 720]}
