@@ -7,7 +7,7 @@ wheels/
 *.egg-info
 
 # jsonl files
-game_state.jsonl
+*.jsonl
 
 # Virtual environments
 .venv
