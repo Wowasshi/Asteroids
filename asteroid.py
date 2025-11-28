@@ -1,4 +1,4 @@
-from circle_shape import CircleShape
+from circleshape import CircleShape
 from constants import LINE_WIDTH
 import pygame
 
